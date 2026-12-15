@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620" role="img" aria-labelledby="title desc">
+  <title id="title">Two jumps from [0, 0] to [3, 3]</title>
+  <desc id="desc">First jump right two columns and up one row to [2, 1]. Then jump right one column and up two rows to [3, 3]. The three numbered circles mark the start and the two landings.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #192a44; }
+    .title { font-size: 38px; font-weight: 700; }
+    .label { font-size: 25px; font-weight: 700; }
+    .note { font-size: 23px; }
+    .axis { font-size: 20px; }
+    .step { font-size: 20px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <pattern id="squares" x="65.5" y="98.5" width="106" height="106" patternUnits="userSpaceOnUse">
+      <rect width="106" height="106" fill="#eef3f9"/>
+      <path d="M53 0h53v53H53z M0 53h53v53H0z" fill="#d8e0eb"/>
+      <path d="M0 0H106V106H0Z M53 0V106 M0 53H106" fill="none" stroke="#9dacbf"/>
+    </pattern>
+    <marker id="first-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5L0 7Z" fill="#9a5203"/>
+    </marker>
+    <marker id="second-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5L0 7Z" fill="#295d89"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="918" height="618" rx="18" fill="#f5f7fc" stroke="#bccade"/>
+  <text x="30" y="55" class="title">Two jumps from corner to goal</text>
+  <rect x="65.5" y="98.5" width="424" height="424" fill="url(#squares)" stroke="#9dacbf"/>
+  <text x="92" y="558" class="axis" text-anchor="middle">0</text>
+  <text x="51" y="504" class="axis" text-anchor="end">0</text>
+  <text x="145" y="558" class="axis" text-anchor="middle">1</text>
+  <text x="51" y="451" class="axis" text-anchor="end">1</text>
+  <text x="198" y="558" class="axis" text-anchor="middle">2</text>
+  <text x="51" y="398" class="axis" text-anchor="end">2</text>
+  <text x="251" y="558" class="axis" text-anchor="middle">3</text>
+  <text x="51" y="345" class="axis" text-anchor="end">3</text>
+  <text x="304" y="558" class="axis" text-anchor="middle">4</text>
+  <text x="51" y="292" class="axis" text-anchor="end">4</text>
+  <text x="357" y="558" class="axis" text-anchor="middle">5</text>
+  <text x="51" y="239" class="axis" text-anchor="end">5</text>
+  <text x="410" y="558" class="axis" text-anchor="middle">6</text>
+  <text x="51" y="186" class="axis" text-anchor="end">6</text>
+  <text x="463" y="558" class="axis" text-anchor="middle">7</text>
+  <text x="51" y="133" class="axis" text-anchor="end">7</text>
+  <text x="277" y="588" class="axis" text-anchor="middle">x = column</text>
+  <text x="28" y="312" class="axis" text-anchor="middle" transform="rotate(-90 28 312)">y = row</text>
+  <path d="M110 496H198V464" fill="none" stroke="#9a5203" stroke-width="5" stroke-linejoin="round" marker-end="url(#first-arrow)"/>
+  <path d="M216 443H251V357" fill="none" stroke="#295d89" stroke-width="5" stroke-linejoin="round" marker-end="url(#second-arrow)"/>
+  <circle cx="92" cy="496" r="17" fill="#ffdf9b" stroke="#9a5203" stroke-width="2"/>
+  <circle cx="198" cy="443" r="17" fill="#cce4ff" stroke="#295d89" stroke-width="2"/>
+  <circle cx="251" cy="337" r="17" fill="#d9f3e4" stroke="#386f56" stroke-width="2"/>
+  <text x="92" y="496" class="step">1</text>
+  <text x="198" y="443" class="step">2</text>
+  <text x="251" y="337" class="step">3</text>
+  <text x="525" y="155" class="label">1. Start at [0, 0]</text>
+  <text x="525" y="230" class="label">2. Jump to [2, 1]</text>
+  <text x="525" y="269" class="note">Two columns right, one row up.</text>
+  <text x="525" y="344" class="label">3. Jump to [3, 3]</text>
+  <text x="525" y="383" class="note">One column right, two rows up.</text>
+  <text x="525" y="473" class="label">3 squares, 2 jumps</text>
+  <text x="525" y="513" class="note">The starting square is on the list.</text>
+</svg>
